@@ -1,3 +1,11 @@
+# En el Explorador de soluciones de Visual Studio:
+# Haz clic derecho sobre la solución.
+# Selecciona Restore NuGet Packages.
+# Esto descargará las dependencias necesarias, incluyendo Entity Framework Core. 
+
+
+
+
 Edunova
 
 Impulsando tu futuro.
