@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Registro.Datos/Registro.Datos.csproj" Id="cc60b522-f06b-4f69-8e70-3d9e97bb95da" />
+  <Project Path="Registro.Entidades/Registro.Entidades.csproj" Id="c148339b-b7a9-493f-a407-715b3a88b49c" />
+  <Project Path="Registro.Logica/Registro.Logica.csproj" Id="be816a88-b4c0-4abe-9b6f-28968f90d670" />
+  <Project Path="Registro.WindowsForms/Registro.WindowsForms.csproj" Id="0a8ffafc-2d81-4973-954e-f462082ffa37" />
+  <Project Path="RegistrodeParticipantesCursos/RegistrodeParticipantesCursos.csproj" />
+</Solution>
